@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+node_modules/
+work/
+logs/
+state/
+queue/
+queue-discord/
+captures/
+cancelled/
+control/
+stt_partial_in/
+*.wav
+*.gguf
+turn-counter.json

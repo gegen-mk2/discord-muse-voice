@@ -1,0 +1,5 @@
+# 制御部（iris-voice-alt の制御系）は Python 3.12 標準ライブラリのみで動作する。
+# このファイルは STT デーモン（stt_daemon_alt.py）を動かす別環境向けの依存。
+# 同梱デーモンは CUDA・float16 固定。版は固定していない（各自の環境で確認すること）。
+numpy
+faster-whisper
